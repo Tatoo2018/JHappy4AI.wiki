@@ -1,4 +1,4 @@
-## バージョン番号の変更の方法 / How to Update Version / 如何更新版本号
+##　How to Update Version / バージョン番号の変更の方法 /  如何更新版本号
 
 ---
 
